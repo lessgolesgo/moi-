@@ -1,0 +1,302 @@
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.6">
+  <style type="text/css">
+    body {background-color: #fbfaf5}
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 22.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.6); -webkit-text-stroke: rgba(242, 235, 219, 0.6)}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb; background-color: #a4391a}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a; min-height: 14.0px}
+    p.p5 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.3); -webkit-text-stroke: rgba(242, 235, 219, 0.3)}
+    p.p6 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: right; font: 11.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.3); -webkit-text-stroke: rgba(242, 235, 219, 0.3); background-color: #0c0b0a}
+    p.p7 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: right; font: 11.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.3); -webkit-text-stroke: rgba(242, 235, 219, 0.3)}
+    p.p8 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a}
+    p.p9 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p10 {margin: 0.0px 0.0px 0.0px 0.0px; font: 64.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p11 {margin: 0.0px 0.0px 0.0px 0.0px; font: 64.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p12 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.5); -webkit-text-stroke: rgba(242, 235, 219, 0.5)}
+    p.p13 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a; background-color: #f2ebdb}
+    p.p14 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p15 {margin: 0.0px 0.0px 0.0px 0.0px; font: 11.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb; background-color: #a4391a}
+    p.p16 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a; background-color: #a4391a; min-height: 14.0px}
+    p.p17 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 28.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a}
+    p.p18 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 28.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p19 {margin: 0.0px 72.0px 0.0px 72.0px; text-align: center; text-indent: -72.0px; font: 14.0px 'Helvetica Neue'; color: #626262; -webkit-text-stroke: #626262}
+    p.p20 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.3); -webkit-text-stroke: rgba(242, 235, 219, 0.3)}
+    p.p21 {margin: 0.0px 0.0px 0.0px 0.0px; font: 28.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p22 {margin: 0.0px 0.0px 0.0px 0.0px; font: 28.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.3); -webkit-text-stroke: rgba(242, 235, 219, 0.3)}
+    p.p23 {margin: 0.0px 0.0px 0.0px 0.0px; font: 80.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.051); -webkit-text-stroke: rgba(242, 235, 219, 0.051)}
+    p.p24 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p25 {margin: 0.0px 0.0px 0.0px 0.0px; font: 42.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p26 {margin: 0.0px 0.0px 40.0px 0.0px; font: 14.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.5); -webkit-text-stroke: rgba(242, 235, 219, 0.5)}
+    p.p27 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.3); -webkit-text-stroke: rgba(242, 235, 219, 0.3)}
+    p.p28 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.7); -webkit-text-stroke: rgba(242, 235, 219, 0.7)}
+    p.p29 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p30 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 16.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p31 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #181cb2; -webkit-text-stroke: #181cb2}
+    p.p32 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #181cb2; -webkit-text-stroke: #181cb2}
+    p.p33 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 16.0px 'Helvetica Neue'; color: #181cb2; -webkit-text-stroke: #181cb2}
+    p.p34 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #63260e; -webkit-text-stroke: #63260e}
+    p.p35 {margin: 0.0px 0.0px 0.0px 0.0px; font: 36.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a}
+    p.p36 {margin: 0.0px 0.0px 0.0px 0.0px; font: 36.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p37 {margin: 0.0px 0.0px 16.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #414141; -webkit-text-stroke: #414141}
+    p.p38 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; -webkit-text-stroke: #000000}
+    p.p39 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #888888; -webkit-text-stroke: #888888}
+    p.p40 {margin: 0.0px 0.0px 0.0px 0.0px; font: 32.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p41 {margin: 0.0px 0.0px 0.0px 0.0px; font: 32.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p42 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a; background-color: #a4391a; min-height: 14.0px}
+    p.p43 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.6); -webkit-text-stroke: rgba(242, 235, 219, 0.6)}
+    p.p44 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a; background-color: #181cb2; min-height: 14.0px}
+    p.p45 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.25); -webkit-text-stroke: rgba(242, 235, 219, 0.25)}
+    p.p46 {margin: 0.0px 0.0px 0.0px 0.0px; font: 80.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p47 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p48 {margin: 0.0px 0.0px 0.0px 0.0px; font: 36.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p49 {margin: 0.0px 0.0px 0.0px 0.0px; font: 52.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p50 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.35); -webkit-text-stroke: rgba(242, 235, 219, 0.35)}
+    p.p51 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.8); -webkit-text-stroke: rgba(242, 235, 219, 0.8)}
+    p.p52 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p53 {margin: 0.0px 0.0px 12.0px 0.0px; font: 12.0px Times; color: #f7f3e9; -webkit-text-stroke: #000000}
+    p.p54 {margin: 0.0px 0.0px 0.0px 0.0px; font: 13.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.5); -webkit-text-stroke: rgba(242, 235, 219, 0.5)}
+    p.p55 {margin: 0.0px 0.0px 0.0px 0.0px; font: 32.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a}
+    p.p56 {margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #515151; -webkit-text-stroke: #515151; min-height: 17.0px}
+    p.p57 {margin: 0.0px 0.0px 14.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #515151; -webkit-text-stroke: #515151}
+    p.p58 {margin: 0.0px 0.0px 0.0px 0.0px; font: 15.0px 'Helvetica Neue'; color: #515151; -webkit-text-stroke: #515151}
+    p.p59 {margin: 0.0px 0.0px 0.0px 0.0px; font: 48.0px 'Helvetica Neue'; color: #000000; color: rgba(0, 0, 0, 0.059); -webkit-text-stroke: rgba(0, 0, 0, 0.059)}
+    p.p60 {margin: 0.0px 0.0px 0.0px 0.0px; font: 24.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a; min-height: 29.0px}
+    p.p61 {margin: 0.0px 0.0px 0.0px 0.0px; font: 20.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a}
+    p.p62 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px 'Helvetica Neue'; color: #747474; -webkit-text-stroke: #747474}
+    p.p63 {margin: 0.0px 0.0px 0.0px 0.0px; font: 10.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a; background-color: #fbfaf5}
+    p.p64 {margin: 0.0px 0.0px 0.0px 0.0px; font: 24.0px 'Helvetica Neue'; color: #0c0b0a; -webkit-text-stroke: #0c0b0a}
+    p.p65 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 40.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb}
+    p.p66 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 40.0px 'Helvetica Neue'; color: #a4391a; -webkit-text-stroke: #a4391a}
+    p.p67 {margin: 0.0px 0.0px 56.0px 0.0px; text-align: center; font: 14.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.4); -webkit-text-stroke: rgba(242, 235, 219, 0.4)}
+    p.p68 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb; background-color: #a4391a}
+    p.p69 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; -webkit-text-stroke: #f2ebdb; background-color: #181cb2}
+    p.p70 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: center; font: 12.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.2); -webkit-text-stroke: rgba(242, 235, 219, 0.2)}
+    p.p71 {margin: 0.0px 0.0px 0.0px 0.0px; font: 16.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.4); -webkit-text-stroke: rgba(242, 235, 219, 0.4)}
+    p.p72 {margin: 0.0px 0.0px 0.0px 0.0px; text-align: right; font: 11.0px 'Helvetica Neue'; color: #f2ebdb; color: rgba(242, 235, 219, 0.2); -webkit-text-stroke: rgba(242, 235, 219, 0.2)}
+    span.s1 {font-kerning: none}
+    span.s2 {font: 9.2px 'Helvetica Neue'; font-kerning: none; color: #a4391a; -webkit-text-stroke: 0px #a4391a}
+    span.s3 {font-kerning: none; background-color: #0c0b0a}
+    span.s4 {font-kerning: none; color: rgba(242, 235, 219, 0.9); background-color: #0c0b0a; -webkit-text-stroke: 0px rgba(242, 235, 219, 0.9)}
+    span.s5 {font-kerning: none; color: rgba(255, 255, 255, 0.35); -webkit-text-stroke: 0px rgba(255, 255, 255, 0.35)}
+    span.s6 {font: 12.0px 'Helvetica Neue'; font-kerning: none; color: #0c0b0a; -webkit-text-stroke: 0px #0c0b0a}
+    span.s7 {font-kerning: none; background-color: #f2ebdb}
+    span.s8 {font-kerning: none; color: #0c0b0a; background-color: #f2ebdb; -webkit-text-stroke: 0px #0c0b0a}
+    span.s9 {font-kerning: none; background-color: rgba(164, 57, 26, 0.15)}
+    span.s10 {font-kerning: none; background-color: rgba(24, 28, 178, 0.15)}
+    span.s11 {font-kerning: none; background-color: #fbfaf5}
+    span.s12 {font-kerning: none; color: #0c0b0a; background-color: #fbfaf5; -webkit-text-stroke: 0px #0c0b0a}
+    span.s13 {font-kerning: none; color: #f2ebdb; background-color: #0c0b0a; -webkit-text-stroke: 0px #f2ebdb}
+    span.s14 {font-kerning: none; background-color: #181cb2}
+    span.s15 {font-kerning: none; background-color: rgba(242, 235, 219, 0.02)}
+    span.s16 {font-kerning: none; background-color: #e2d8be}
+    span.s17 {font-kerning: none; color: #0c0b0a; background-color: #e2d8be; -webkit-text-stroke: 0px #0c0b0a}
+    span.s18 {font-kerning: none; color: rgba(242, 235, 219, 0.4); background-color: #0c0b0a; -webkit-text-stroke: 0px rgba(242, 235, 219, 0.4)}
+    span.s19 {font-kerning: none; background-color: #0a0a09}
+    span.s20 {font-kerning: none; color: #a4391a; background-color: #0a0a09; -webkit-text-stroke: 0px #a4391a}
+    table.t1 {margin: 0.0px 0.0px 40.0px 0.0px; border-collapse: collapse}
+    td.td1 {width: 112.0px; border-style: solid; border-width: 0.0px 0.0px 1.0px 0.0px; border-color: #f2ebdb #f2ebdb #f2ebdb #f2ebdb; padding: 14.0px 0.0px 14.0px 0.0px}
+    td.td2 {width: 168.0px; border-style: solid; border-width: 0.0px 0.0px 1.0px 0.0px; border-color: #f2ebdb #f2ebdb #f2ebdb #f2ebdb; padding: 14.0px 0.0px 14.0px 0.0px}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">Moi</span><span class="s2"><sup>TM</sup><sup></sup></span></p>
+<p class="p2"><span class="s1">WHAT WE DO</span></p>
+<p class="p2"><span class="s1">STORY</span></p>
+<p class="p2"><span class="s1">EVENTS</span></p>
+<p class="p2"><span class="s1">FOR BRANDS</span></p>
+<p class="p3"><span class="s1">WORK WITH US</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p5"><span class="s3">EST. NOVEMBER 2025</span></p>
+<p class="p6"><span class="s1">HYDERABAD, INDIA</span></p>
+<p class="p7"><span class="s3">POPPING TO YOUR CITY SOON</span></p>
+<p class="p8"><span class="s3">MOI KITCHEN Â· MOI SOCIAL Â· HYDERABAD Â· CULTURE Â· FOOD Â· ART Â·</span></p>
+<p class="p9"><span class="s3">NORTHEAST CULTURE MEETS THE WORLD</span></p>
+<p class="p10"><span class="s3">This is</span></p>
+<p class="p11"><span class="s3">Moi.</span></p>
+<p class="p10"><span class="s3">Not just food.</span></p>
+<p class="p12"><span class="s4">A platform. A movement. A brand.</span><span class="s1"><br>
+</span><span class="s3">Born in HCU. Built on homesickness, hunger, and the belief that Northeast culture deserves a louder seat at the table.</span></p>
+<p class="p13"><span class="s1">WORK WITH US</span></p>
+<p class="p14"><span class="s3">OUR STORY</span></p>
+<p class="p15"><span class="s1">MOI KITCHEN</span><span class="s5">Â€”<span class="Apple-converted-space"> </span></span><span class="s6"> </span><span class="s1">MOI SOCIAL</span><span class="s5"> Â€”</span><span class="s1">NORTHEAST INDIA</span><span class="s5"><span class="Apple-converted-space"> </span></span><span class="s6"> </span><span class="s1">FOOD · ART<span class="Apple-converted-space">  </span>CULTURE</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">HYDERABAD</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">COMMUNITY FIRST</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">BUILT BY STUDENTS</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">CORPORATE PARTNERSHIPS OPEN</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">MOI KITCHEN</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">MOI SOCIAL</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">NORTHEAST INDIA</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">FOOD Â· ART Â· CULTURE</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">HYDERABAD</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">COMMUNITY FIRST</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">BUILT BY STUDENTS</span><span class="s5">Â€”</span><span class="s6"> </span><span class="s1">CORPORATE PARTNERSHIPS OPEN</span><span class="s5">Â€”</span></p>
+<p class="p16"><span class="s1"></span><br></p>
+<p class="p17"><span class="s7">"We didn't start a business.</span></p>
+<p class="p17"><span class="s7">We started cooking for people we love</span></p>
+<p class="p18"><span class="s8">and </span><span class="s7">it became something bigger.</span><span class="s8">”</span></p>
+<p class="p19"><span class="s7">Moi is a cultural platform rooted in the Northeast Indian experience. We build community through food, art, and gathering. The kitchen is where it started. The movement is where it's going.</span></p>
+<p class="p20"><span class="s3">WHAT WE ARE</span></p>
+<p class="p21"><span class="s3">Two verticals.</span></p>
+<p class="p22"><span class="s3">One brand.</span></p>
+<p class="p23"><span class="s3">01</span></p>
+<p class="p24"><span class="s9">MOI KITCHEN</span></p>
+<p class="p25"><span class="s3">Northeast food,</span></p>
+<p class="p25"><span class="s3">delivered with heart.</span></p>
+<p class="p26"><span class="s3">A cloud kitchen born in HCU with zero investment. Every Sunday, pre-bookings only, delivered by hand. Sticky rice, pork curry, bamboo shoot and the food we missed from home.</span></p>
+<p class="p27"><span class="s3">MODEL</span></p>
+<p class="p28"><span class="s3">Cloud kitchen · delivery</span></p>
+<p class="p27"><span class="s3">OPERATING</span></p>
+<p class="p28"><span class="s3">Every Sunday Â· pre-book only</span></p>
+<p class="p27"><span class="s3">NEXT UP</span></p>
+<p class="p28"><span class="s3">Swiggy · more days · catering</span></p>
+<p class="p29"><span class="s3">EXPLORE KITCHEN</span></p>
+<p class="p30"><span class="s3">Â†’</span></p>
+<p class="p23"><span class="s3">02</span></p>
+<p class="p31"><span class="s10">MOI SOCIAL</span></p>
+<p class="p25"><span class="s3">Where artists</span></p>
+<p class="p25"><span class="s3">find their table.</span></p>
+<p class="p26"><span class="s3">A cultural platform connecting artists, actors, musicians and creators. Curated events where food meets performance, movement and community. Northeast culture as a creative force.</span></p>
+<p class="p27"><span class="s3">MODEL</span></p>
+<p class="p28"><span class="s3">Events Â· collabs Â· experiences</span></p>
+<p class="p27"><span class="s3">PARTNERS</span></p>
+<p class="p28"><span class="s3">White Canvas Hyderabad + more</span></p>
+<p class="p27"><span class="s3">NEXT UP</span></p>
+<p class="p28"><span class="s3">June 20th summer event</span></p>
+<p class="p32"><span class="s3">EXPLORE SOCIAL</span></p>
+<p class="p33"><span class="s3">Â†’</span></p>
+<p class="p34"><span class="s11">ORIGIN STORY</span></p>
+<p class="p35"><span class="s11">Two students.</span></p>
+<p class="p36"><span class="s11">One mission.</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p37"><span class="s11">We're a Physics student and a Theatre Arts student from HCU, Hyderabad. We started cooking for friends because we missed home â€” </span><span class="s12">real Home food.</span></p>
+<p class="p37"><span class="s11">In November 2024, with zero investment, we launched Moi Kitchen. Pre-bookings only. Delivered by hand. We built our own BBQ stand. We almost set the house on fire making tomato chutney. We did stalls at Sukoon. We showed up every Sunday.</span></p>
+<p class="p37"><span class="s11">Now we're building Moi Social â€” because we realized the food was just the way in. </span><span class="s12">The real thing we're building is community.</span></p>
+<p class="p38"><span class="s1"><b>₹0.00</b><b></b></span></p>
+<p class="p39"><span class="s11">START CAPITAL</span></p>
+<p class="p40"><span class="s11">Nov '25</span></p>
+<p class="p39"><span class="s11">FOUNDED</span></p>
+<p class="p40"><span class="s11">100%</span></p>
+<p class="p39"><span class="s11">HAND-DELIVERED</span></p>
+<p class="p41"><span class="s3">"Cooked with love</span></p>
+<p class="p40"><span class="s13">and </span><span class="s3">student-level</span></p>
+<p class="p41"><span class="s3">desperation."</span></p>
+<p class="p42"><span class="s1"></span><br></p>
+<p class="p43"><span class="s13">November 2025</span><span class="s3"> â€” Started with zero investment in HCU. First Sunday deliveries, all pre-booked.</span></p>
+<p class="p42"><span class="s1"></span><br></p>
+<p class="p43"><span class="s13">Built a BBQ stand</span><span class="s3"> â€” Literally fabricated our own barrel grill for the Sukoon stall. Day 2 was welding.</span></p>
+<p class="p42"><span class="s1"></span><br></p>
+<p class="p43"><span class="s13">Summer picnic pop-up</span><span class="s3"> â€” Buffalo Lake, HCU. Moi Kitchen goes outdoor. Community building begins.</span></p>
+<p class="p42"><span class="s1"></span><br></p>
+<p class="p43"><span class="s13">Moi Social is born</span><span class="s3"> â€” We realized food was the entry point. The real product is belonging.</span></p>
+<p class="p44"><span class="s1"></span><br></p>
+<p class="p43"><span class="s13">Next</span><span class="s3"> â€” Swiggy and Zomato aunch soon. More event days. Brand partnerships. June 20 with White Canvas.</span></p>
+<p class="p45"><span class="s3">UPCOMING</span></p>
+<p class="p46"><span class="s3">20</span></p>
+<p class="p47"><span class="s3">JUNE 2026</span></p>
+<p class="p48"><span class="s3">Moi Social Ã—</span></p>
+<p class="p36"><span class="s3">White Canvas</span></p>
+<p class="p48"><span class="s3">Hyderabad</span></p>
+<p class="p26"><span class="s3">A Northeast summer cook-with-us paired with a physical movement workshop. Food as performance. Strangers becoming community. Come as you are.</span></p>
+<p class="p29"><span class="s14">REGISTER INTEREST</span></p>
+<p class="p45"><span class="s15">IN COLLABORATION WITH</span></p>
+<p class="p49"><span class="s15">THE MOVING FEAST</span></p>
+<table cellspacing="0" cellpadding="0" class="t1">
+  <tbody>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p50"><span class="s15">DATE</span></p>
+      </td>
+      <td valign="middle" class="td2">
+        <p class="p51"><span class="s15">20th June 2026<span class="Apple-converted-space">  </span>. 4:30 PM</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p50"><span class="s15">FORMAT</span></p>
+      </td>
+      <td valign="middle" class="td2">
+        <p class="p51"><span class="s15">A Northeast inspired evening of food, movement, and meaningful connections.</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p50"><span class="s15">CUISINE</span></p>
+      </td>
+      <td valign="middle" class="td2">
+        <p class="p51"><span class="s15">Northeast summer menu</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p50"><span class="s15">CAPACITY</span></p>
+      </td>
+      <td valign="middle" class="td2">
+        <p class="p51"><span class="s15">Limited seats · pre-booking only</span></p>
+      </td>
+    </tr>
+    <tr>
+      <td valign="middle" class="td1">
+        <p class="p50"><span class="s15">LOCATION</span></p>
+      </td>
+      <td valign="middle" class="td2">
+        <p class="p51"><span class="s15">Hyderabad (The White Canvas)</span></p>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<p class="p9"><span class="s15">01</span></p>
+<p class="p52"><span class="s15">Curated feast</span></p>
+<p class="p53"><span class="s1">A menu inspired by Northeast India featuring seasonal ingredients, shared plates, and comforting flavours.</span></p>
+<p class="p9"><span class="s15">02</span></p>
+<p class="p52"><span class="s15">Physical movement workshop</span></p>
+<p class="p54"><span class="s15">Body as expression. Led by Biswajit Kalita.we explore simple excercises that spark connection, presence and creativity.No experience needed.</span></p>
+<p class="p9"><span class="s15">03</span></p>
+<p class="p52"><span class="s15">Community meal</span></p>
+<p class="p54"><span class="s15">Everyone eats together. That's the point.thoughtfully designed moments that turns strangers into conversation partners.</span></p>
+<p class="p34"><span class="s16">FOR CORPORATES &amp; BRANDS</span></p>
+<p class="p55"><span class="s16">Culture is the</span></p>
+<p class="p40"><span class="s17">new </span><span class="s16">marketing.</span></p>
+<p class="p56"><span class="s1"></span><br></p>
+<p class="p57"><span class="s16">Moi isn't just a food brand. We're a community platform with a genuine audience â€” students, artists, creators<span class="Apple-converted-space">  </span>who actually care about what they consume.</span></p>
+<p class="p57"><span class="s16">We offer brands a way to show up authentically inside a cultural moment â€” not as sponsors, but as participants.</span></p>
+<p class="p58"><span class="s16">If you want to reach Gen Z in Hyderabad in a way they'll actually remember, </span><span class="s17">this is it.</span></p>
+<p class="p4"><span class="s1"></span><br></p>
+<p class="p59"><span class="s11">01</span></p>
+<p class="p60"><span class="s1"></span><br></p>
+<p class="p61"><span class="s11">Event catering</span></p>
+<p class="p62"><span class="s11">Northeast cuisine at your corporate events, offsites, and brand activations. A distinctive cultural experience your guests won't forget.</span></p>
+<p class="p63"><span class="s1">MOI KITCHEN</span></p>
+<p class="p59"><span class="s11">02</span></p>
+<p class="p64"><span class="s11">­</span></p>
+<p class="p61"><span class="s11">Branded experiences</span></p>
+<p class="p62"><span class="s11">Co-create cultural events under your brand. Cook-withs, pop-ups, artist collabs â€” community-built, brand-activated.</span></p>
+<p class="p63"><span class="s1">MOI SOCIAL</span></p>
+<p class="p59"><span class="s11">03</span></p>
+<p class="p60"><span class="s1"></span><br></p>
+<p class="p61"><span class="s11">Community access</span></p>
+<p class="p62"><span class="s11">Direct reach into Hyderabad's student, artist, and creative communities. Authentic â€” not paid-ad authentic. Actually authentic.</span></p>
+<p class="p63"><span class="s1">BOTH VERTICALS</span></p>
+<p class="p59"><span class="s11">04</span></p>
+<p class="p60"><span class="s1"></span><br></p>
+<p class="p61"><span class="s11">Cultural consulting</span></p>
+<p class="p62"><span class="s11">Need Northeast cultural input for your brand? We're the connective tissue between Northeast India and mainstream Hyderabad.</span></p>
+<p class="p63"><span class="s1">MOI SOCIAL</span></p>
+<p class="p59"><span class="s11">05</span></p>
+<p class="p60"><span class="s1"></span><br></p>
+<p class="p61"><span class="s11">Content + storytelling</span></p>
+<p class="p62"><span class="s11">Reels, documentaries, brand stories. We know how to make content that actually reaches people â€” our track record shows it.</span></p>
+<p class="p63"><span class="s1">MOI KITCHEN</span></p>
+<p class="p59"><span class="s11">06</span></p>
+<p class="p60"><span class="s1"></span><br></p>
+<p class="p61"><span class="s11">Custom partnership</span></p>
+<p class="p62"><span class="s11">Have something else in mind? We're early-stage and open. Let's build something together that neither of us has done before.</span></p>
+<p class="p63"><span class="s1">OPEN</span></p>
+<p class="p65"><span class="s3">Let's build</span></p>
+<p class="p66"><span class="s3">something together.</span></p>
+<p class="p67"><span class="s3">Whether you want to pre-book Sunday lunch, attend a Moi Social event,</span><span class="s1"><br>
+</span><span class="s3">or explore a brand partnership â€” we want to hear from you.</span></p>
+<p class="p68"><span class="s1">PRE-BOOK FOOD</span></p>
+<p class="p69"><span class="s1">JOIN AN EVENT</span></p>
+<p class="p13"><span class="s1">BRAND PARTNERSHIP</span></p>
+<p class="p70"><span class="s18">@THE.MOIKITCHEN</span><span class="s3">  Â·  </span><span class="s18">@MOI_SOCIAL</span><span class="s3">  Â·  +91 70026 34002</span></p>
+<p class="p71"><span class="s19">Moi</span><span class="s20">tm</span><span class="s19"> â€” Kitchen &amp; Social</span></p>
+<p class="p72"><span class="s19">Hyderabad Â· Est. 2024</span></p>
+<p class="p72"><span class="s19">Northeast culture. Everywhere.</span></p>
+</body>
+</html>
